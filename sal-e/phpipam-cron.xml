@@ -13,7 +13,7 @@
   <Category>Network:Management</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://phpipam.net/css/images/logo_icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/SAL-e/docker-templates/master/images/shared-logo_icon-icon.jpg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
